@@ -41,3 +41,17 @@ A good example of this would be the player spawner. find obj_player_spawner in t
 <img width="203" height="93" alt="image" src="https://github.com/user-attachments/assets/d9dcf40d-8da1-4441-b4e5-b384640ea08b" />
 
 Once it's in, you can (in theory) play the stage. all other objects work the same as this; you find the spawner, and click and drag it onto the stage as desired.
+
+# Tips and Tricks
+
+### tilesets
+
+Gamemaker has a built in system for making 'brushes' from tiles in a tileset. these brushes can be used to quickly draw stuff that are more than 1 tile large. 
+
+There is also a system for automatically placing down the desired tile, called auto tiling. once set up, it removes the legwork of placing down tiles for the top, bottom, and most other common orientations. 
+
+### objects
+
+You can create new instance layers to seperate different kinds of objects (collisions, player, enemies, etc). This makes it easier to see things, as you can toggle the visibility of each instance layer individually. 
+
+Most objects use creation code to change what they do on an instance by instance basis. This is convenient for things like armor capsules. 
