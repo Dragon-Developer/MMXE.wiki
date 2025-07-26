@@ -11,4 +11,4 @@ This wiki does not provide anything in regards to basic programming. while you d
 * how to google a programming problem
 this wiki presumes that you know these before reading. 
 
-### IF YOU ASK HOW TO DO THESE ON DISCORD YOU WILL BE PROMPTLY IGNORED
+If you ask questions regarding coding basics to any of the developers, you will be promptly ignored.
