@@ -48,10 +48,21 @@ Once it's in, you can (in theory) play the stage. all other objects work the sam
 
 Gamemaker has a built in system for making 'brushes' from tiles in a tileset. these brushes can be used to quickly draw stuff that are more than 1 tile large. 
 
-There is also a system for automatically placing down the desired tile, called auto tiling. once set up, it removes the legwork of placing down tiles for the top, bottom, and most other common orientations. 
+There is also a system for automatically placing down the desired tile, called auto tiling. once set up, it removes the legwork of placing down tiles for the top, bottom, and most other common orientations, though tiles placed this way tend to look 'samey'. It is reccomended to use this as a starting point, not as the only tool you will ever use.
 
 ### objects
 
 You can create new instance layers to seperate different kinds of objects (collisions, player, enemies, etc). This makes it easier to see things, as you can toggle the visibility of each instance layer individually. 
 
 Most objects use creation code to change what they do on an instance by instance basis. This is convenient for things like armor capsules. 
+
+### Room Designing
+
+There isn't a lot of complicated stuff regarding the design of Megaman X stages. The best way to make a level is to make a squiggly line, straighten it out a bit, and add obstacles along this line. 
+
+When dealing with stage gimmicks, make sure to show the gimmick off in a safe environment and escalate the danger from there. If the gimmick is a rising platform, show an enemy on the platform, then put the platforms over a deep pit to make the player use the platforms to progress, then have spikes or a bottomless pit under the platforms to increase the danger. 
+
+Enemies help control the difficulty of the stage, so placing them can be quite daunting. There are only a few things you need to follow when adding enemies, however:
+* Keep them somewhat seperated. Dealing with more than three enemies can become overwhelming to any player at any skill level.
+* Don't put them on the edge of ledges players must climb up. It's hard to deal with enemies at that angle, and can frustrate players.
+* Have checkpoints be a distance away from enemies. Checkpoints are meant to be a safe spot, not a place to repeatedly die. 
