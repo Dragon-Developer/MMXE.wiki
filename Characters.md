@@ -48,6 +48,14 @@ A major part of the later megaman games were the multiple playable characters. M
 
 **_For MMXE staff, IDGAF about doing all of this. im only going to do what is needed for special weapons. most of everything else should be self explanatory in the file, and are not related to the weapon system._**
 
+For an example, the ZeroCharacter constructor will be used. 
+
+<img width="394" height="177" alt="image" src="https://github.com/user-attachments/assets/66c76e05-65ae-42bd-9230-a6356c322366" />
+
+Characters have an init script, which allows them to set stuff they use by default. Most megaman x characters will have add_dash() and add_wall_jump() in there, as these are default function used by megaman x. other (possible) additions include sliding, double jumping, and flight. 
+
+Each character has a list of weapons they can use. This list of weapons also comes with a list of requirements to use the weapon. If the requirement is not met, then the weapon is not added when the stage starts. Weapons can be added to the player entity mid stage regardless of the weapon list in the character constructor, so you can give 'temporary powerups' or force players to use a specific weapon if needed.
+
 # Armors
 
 Characters can use armors to have upgrades added to them mid-level. There is no limit to the amount of armors, what they can do to the character, or the amount of copies a character has of an armor. 
