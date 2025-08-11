@@ -44,7 +44,9 @@ The animation system is a different chapter. if you absolutely need to know how,
 
 # Seperate characters
 
-Not implemented. will elaborate further when i know what the fuck im talking about
+A major part of the later megaman games were the multiple playable characters. MMXE has support for seperate characters, through the use of global.character and BaseCharacter. 
+
+**_For MMXE staff, IDGAF about doing all of this. im only going to do what is needed for special weapons. most of everything else should be self explanatory in the file, and are not related to the weapon system._**
 
 # Armors
 
