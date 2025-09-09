@@ -55,5 +55,3 @@ Weapon data also carries a variable for comboiness. If you wish to make a game l
 * projectiles have a comboiness value. A regular enemy always has a comboed value of zero when not hurt.
 * projectiles raise the enemy's comboed value to the projectile's comboiness value.
 * if a projectile has a lower comboiness value than the enemy's current comboed value, the shot is ignored. 
-
-**_For MMXE programmers, this functionality hasnt been implemented yet. it is still a good idea to plan the value out ahead of time. generally, keep special weapon values above 4 to allow them to combo with the fully charged shot of an arm part._**
