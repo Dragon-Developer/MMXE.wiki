@@ -9,6 +9,7 @@ This wiki does not provide anything in regards to basic programming. while you d
 * the return keyword
 * for loops
 * how to google a programming problem
+
 this wiki presumes that you know these before reading. 
 
 If you ask questions regarding coding basics to any of the developers, you will be promptly ignored.
