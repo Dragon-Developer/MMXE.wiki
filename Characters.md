@@ -77,3 +77,30 @@ The top part is the important bit, as it defines all of the things we need to in
 
 Inheriting is a powerful tool to allow one object to reuse code from another object. For example, everything that inherits from the BootPartBase() function is able to call add_air_dash(), a function that adds the air dash without any extra setup. if you have an armor that you can upgrade, it may be useful to make several variations and have the higher tiers inherit from the tier below it. 
 
+There are five default armor types: Helm, Body, Arms, Boot, and Chip. Each of these default armor options have different values and do different things. There are no restrictions on adding armors, though the graphics may look odd. 
+
+## armor functions
+
+some armor types contain premade functions to add states. all you need to do is call the function, and the states will be added when the armor is equipped. 
+
+### Boots
+
+* add_air_dash()
+
+adds air dash. by default, the air dash has a duration of 15 frames, and the same speed as the regular dash. 
+
+### Arms
+
+nothing yet.
+
+### Body
+
+nothing yet.
+
+### Head
+
+nothing yet
+
+### Chips
+
+nothing yet
