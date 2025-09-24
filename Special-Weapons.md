@@ -26,3 +26,13 @@ Weapon data also carries a variable for comboiness. If you wish to make a game l
 * projectiles have a comboiness value. A regular enemy always has a comboed value of zero when not hurt.
 * projectiles raise the enemy's comboed value to the projectile's comboiness value.
 * if a projectile has a lower comboiness value than the enemy's current comboed value, the shot is ignored. 
+
+# Weapon Types
+
+There are a planned total of four weapon types. 
+* Projectile based weapons. You define the projectiles and charge limit, and the player can charge the weapon and shoot them as needed. 
+* State based weapons. When the player is made, they get extra states and will be placed into these states when the weapon is fired. 
+* Aimable weapons. these weapons will prevent movement while using, and can be aimed in the listed directions. the listed directions only cover 180 degrees in front of the player, as these angles will be mirrored to cover the other direction. 
+* Melee weapons. Similar to projectile weapons, but also includes putting the player into a dedicated "melee" state. 
+
+a raw code type weapon may also be added. it would just run code provided by the weapon. it would be used for things like the gears or x-drive from x8. 
