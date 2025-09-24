@@ -56,6 +56,12 @@ Characters have an init script, which allows them to set stuff they use by defau
 
 Each character has a list of weapons they can use. This list of weapons also comes with a list of requirements to use the weapon. If the requirement is not met, then the weapon is not added when the stage starts. Weapons can be added to the player entity mid stage regardless of the weapon list in the character constructor, so you can give 'temporary powerups' or force players to use a specific weapon if needed.
 
+## Palettes
+
+Each character can define their default palette. this can be used for things such as base weapons for a character, giga attacks, etc.
+
+The order of colors in the palette is important! the order must be kept when defining weapon palettes!
+
 # Armors
 
 Characters can use armors to have upgrades added to them mid-level. There is no limit to the amount of armors, what they can do to the character, or the amount of copies a character has of an armor. 
