@@ -16,6 +16,7 @@ Weapon data can also contain a different animation name, in the case that you wi
 
 <img width="507" height="260" alt="image" src="https://github.com/user-attachments/assets/dc7df6cd-ab64-446d-9d14-54fec5baac4f" />
 
+**change this. it uses the old animation setup**
 This is Xeno Missile's weapon data. It carries things that can change during operation, such as speed. 
 
 The weapon data also carries the create and step functions. 
