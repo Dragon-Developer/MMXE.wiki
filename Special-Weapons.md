@@ -2,6 +2,8 @@
 
 weapons are created very similarly to enemies, containing variables that hold functions they use to do things. 
 
+A major distinction between weapons and enemies is that weapons do not end up as instances. You cannot use instance related functions to detect projectiles; it will always return false. 
+
 For the example, a weapon called Xeno Missile will be used. it is meant to replicate the missiles from super metroid.
 
 <img width="690" height="342" alt="image" src="https://github.com/user-attachments/assets/44692ca1-007b-47d7-87cf-283157fc710e" />
@@ -10,13 +12,11 @@ In the image above, there are 2 different functions: the XenoMissile() construct
 
 <img width="686" height="63" alt="image" src="https://github.com/user-attachments/assets/292875bf-a3aa-4521-bc1e-53e55143608d" />
 
-This is Xeno Missile's Weapon constructor. Weapon constructors carry things that are usually static, such as the charge limits and what data is used at what charge level. 
+This is Xeno Missile's Weapon constructor. Weapon constructors carry things that are usually static, such as the charge limits and what data is used at what charge level. It also contains the name of the animation used.
 
-Weapon data can also contain a different animation name, in the case that you wish to use a unique animation. This is useful in cases where you want megaman to throw something instead of shoot it, for instance. 
+Weapon data can also contain a different player animation name, in the case that you wish to use a unique animation. This is useful in cases where you want megaman to throw something instead of shoot it, for instance. 
 
 <img width="507" height="260" alt="image" src="https://github.com/user-attachments/assets/dc7df6cd-ab64-446d-9d14-54fec5baac4f" />
-
-**change this. it uses the old animation setup**
 
 This is Xeno Missile's weapon data. It carries things that can change during operation, such as speed. 
 
