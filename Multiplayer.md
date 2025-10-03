@@ -10,6 +10,6 @@ from this multiplayer lobby, all players must stand within the lobby exit zone. 
 
 # Designing for multiplayer
 
-For most of the things you will add, multiplayer should work just fine. When adding code that looks for the nearest player, it is important to remember that with multiple people jumping around, the nearest player can change rapidly. It is reccomended to have one player be the 'target player', and only set this once the enemy is 'activated' or 'engaged'.
+When making new components, you should consider what variables change a lot during gameplay. if the variable changes significantly, consider adding it to the serializer so rollback can consider it during multiplayer sessions.
 
-**magma dragoon would be a good example, but I should add a 'target player' variable. should it be set manually by the player or when face player is called?**
+to add a variable to the serializer of a component, use self.serializer.addVariable("name of variable"). if the variable is a struct, change addVariable for addCustom.
