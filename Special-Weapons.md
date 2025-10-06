@@ -38,3 +38,26 @@ There are a planned total of four weapon types.
 * Melee weapons. Similar to projectile weapons, but also includes putting the player into a dedicated "melee" state. 
 
 a raw code type weapon may also be added. it would just run code provided by the weapon. it would be used for things like the gears or x-drive from x8. 
+
+# Future doccumentation
+
+## melee weapons
+
+presumably they would just need a corresponding swing weapon sprite. otherwise, if the player contains a weapon that is classified as melee, enable the melee state. 
+
+## aimable weapons
+
+same as melee, adds aiming states. there should be options for smooth aiming (bullets dont snap), and codeside rotation vs image based rotation.
+
+## state based weapons
+
+when detected, it adds the defined states. when used, it puts the player into the state
+
+## weapon energy
+
+uses the weapon energy defined on a per-shot basis. when reloading, remember that x comes with energy balancer by default.
+
+## loadout
+
+may not be in first release. will save to player save.
+
