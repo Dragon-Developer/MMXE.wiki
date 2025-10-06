@@ -33,3 +33,7 @@ https://www.aseprite.org/ is the MMXE team's reccomended desktop image editor. i
 ## Gamemaker settings
 
 Gamemaker has some settings that are on by default which could make development harder. Notably, gamemaker's built in system to suggest code changes dislikes the way that MMXE was written. I can assure you, it's mostly wrong about the code being bad! Disabling feather will help avoid confusion.
+
+# Future Doccumentation
+
+these are notes for the wiki developer. some features dont exist yet so it helps the wiki developer to keep tabs on what goes where and how.
