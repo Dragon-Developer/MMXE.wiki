@@ -59,3 +59,13 @@ The animations themselves look like this:
 * "keyframes" - the actual animation data. holds an array of structs that contain "key" and "frame" data.
 * "key" - how many frames after the animation starts to change the animation frame to the provided "frame" variable
 * "frame" - the frame of animation that is switched to when the animation progresses to the provided "key"
+
+# Future Doccumentation
+
+## animation tool
+
+only kind of exists at the moment, will ask dark about it. would be cool if it could reposition sprites, though i doubt thats in scope.
+
+## spriteloader
+
+it exists. seems to have issues if something else loads the same folder. nine times out of ten, it should be fine. otherwise, use generic animated object.
