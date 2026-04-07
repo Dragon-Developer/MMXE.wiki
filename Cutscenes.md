@@ -17,7 +17,7 @@ Spawns a dialouge box and waits for it to dissapear before making it go away
 
 ## Do Action
 
-`cutscene_do_action([actions])`
+`cutscene_do_action([actions], actor)`
 
 Makes the player perform specific actions. The actions array is formatted similarly to the scripted inputs file, as it alternates strings of inputs and integers for input time. 
 
