@@ -21,11 +21,12 @@ This wiki is laid out in order of interest, so things you would care about more 
 ### The cool stuff
 
 * New special weapons
-* New Armors
+* New armors
 * New characters
 * New stages
 * New enemies
 * New bosses 
+* Cutscenes
 
 ### Deeper edits
 
