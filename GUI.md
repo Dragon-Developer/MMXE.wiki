@@ -1,1 +1,0 @@
-The GUI object is a powerful tool, allowing you to make better settings 
