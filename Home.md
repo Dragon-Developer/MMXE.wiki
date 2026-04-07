@@ -14,6 +14,26 @@ this wiki presumes that you know these before reading.
 
 If you ask questions regarding coding basics to any of the developers, you will be promptly ignored.
 
+# Index
+
+This wiki is laid out in order of interest, so things you would care about more are higher up.
+
+### The cool stuff
+
+* New special weapons
+* New Armors
+* New characters
+* New stages
+* New enemies
+* New bosses 
+
+### Deeper edits
+
+* The component system
+* GameLoop
+* The animation system
+* HazyGUI
+
 # Reccomendations
 
 ## Using a Github repository
