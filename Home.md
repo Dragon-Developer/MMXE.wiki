@@ -53,4 +53,6 @@ An image editor is reccomended, even if you don't plan on making new art. The pa
 
 https://www.aseprite.org/ is the MMXE team's reccomended desktop image editor. it is a paid program, however. 
 
-Some crazy individuals use paint.net
+If you do not have money, or do not want to spend money, you can use pixel studio. It is free and beginner friendly.
+
+All suggested image editors are used by the team regularly. If you wish to learn them you can ask the team (Politely!) for some pointers
