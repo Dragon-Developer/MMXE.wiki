@@ -2,35 +2,46 @@
 
 The cutscene system can allow you to take control of the player and perform a fixed set of actions. 
 
+Some functions require the cutscene object to be passed through. If you spawn the cutscene in through spawn_cutscene, simply pass in `actor`. 
+
 ## Add Dialouge
 
-`_cut.add_dialouge([dialouge array])`
+`cutscene_add_dialouge([dialouge array], actor)`
 
 Spawns a dialouge box and waits for it to dissapear before making it go away
 
 ### Example
+<img width="332" height="353" alt="image" src="https://github.com/user-attachments/assets/57c78541-d2d8-401a-84c0-8900f971e2c0" />
 
-<img width="368" height="116" alt="image" src="https://github.com/user-attachments/assets/586b5264-59d4-4816-9b7d-850d19327b49" />
+### Note: dialouge is cut off as the contents of the dialouge do not matter for this function.
 
 ## Do Action
 
-`_cut.do_action([actions])`
+`cutscene_do_action([actions])`
 
 Makes the player perform specific actions. The actions array is formatted similarly to the scripted inputs file, as it alternates strings of inputs and integers for input time. 
 
 the last part of the array needs to be "Maverick Dead". If this is not in the array you will get an error!
 
 ### Example
-<img width="147" height="368" alt="image" src="https://github.com/user-attachments/assets/818d0ef2-7e9c-41c8-bef9-949ed4facb63" />
+<img width="165" height="115" alt="image" src="https://github.com/user-attachments/assets/62ec0519-82bd-4abb-8262-18647f777a0e" />
 
 ## Move Player
 
-`_cut.move_player(Vec2, Additive)`
+`cutscene_move_player(Vec2, Additive)`
 
 Takes a Vec2 and moves the player to that position. If Additive is true, the Vec2 is instead added to the player position. 
 
 Additive is optional. only passing the Vec2 is fine. 
 
 ### Example
+<img width="310" height="24" alt="image" src="https://github.com/user-attachments/assets/acbeeadd-eb25-4be8-99e7-8a67b7e4a328" />
 
-<img width="265" height="18" alt="image" src="https://github.com/user-attachments/assets/a85dbb4a-ed40-4351-b949-749837a01828" />
+## Set State
+
+`cutscene_set_player_state("state")`
+
+sets the player's state to the listed state. "state" is a string, and should match the name of an existing state.
+
+### Example
+<img width="244" height="19" alt="image" src="https://github.com/user-attachments/assets/ff9a77fe-812d-457f-a398-2d7c28578394" />
